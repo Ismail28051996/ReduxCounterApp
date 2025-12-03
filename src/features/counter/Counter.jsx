@@ -3,7 +3,7 @@ import { useSelector, useDispatch } from 'react-redux'
 import { decrement, increment, reset } from './counterSlice'
 
 export default function Counter() {
-  // console.log("first")
+  
   const count = useSelector((state) => state.counter.value)
   const dispatch = useDispatch()
 
@@ -13,6 +13,8 @@ export default function Counter() {
         <button
           aria-label="Increment value"
           onClick={() => dispatch(increment())}
+
+          // onClick={handlClick}
         >
           Increment
         </button>
